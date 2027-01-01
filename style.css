@@ -13,5 +13,5 @@ a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:.85r
 .post{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1rem}
 .post time{color:var(--muted);font-size:.9rem}.post h2{margin:.3rem 0}
 .motto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
-.motto-card{min-height:320px;border-radius:12px;background-size:contain;background-repeat:no-repeat;background-color:#efe5d0;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center}
+.motto-card{aspect-ratio:16/10;border-radius:12px;background-size:cover;background-repeat:no-repeat;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center}
 .motto-card span{color:#fff;font-size:1.3rem;font-weight:700;line-height:1.6;text-shadow:0 1px 6px rgba(0,0,0,.8);background:rgba(0,0,0,.25);padding:.4rem .8rem;border-radius:8px}
