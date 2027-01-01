@@ -1,0 +1,14 @@
+:root{--ink:#1f2937;--muted:#6b7280;--accent:#2563eb;--bg:#fafaf9;--card:#fff;--line:#e5e7eb}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+header{background:#111827;color:#fff;padding:3rem 1rem 2rem;text-align:center}
+header h1{margin:0;font-size:2rem}header p{color:#d1d5db;margin:.5rem 0 0}
+nav{display:flex;gap:1.2rem;justify-content:center;padding:.8rem;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap;position:sticky;top:0}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}nav a:hover{color:var(--accent)}
+main{max-width:860px;margin:0 auto;padding:2rem 1rem}
+.motto{text-align:center;font-size:1.15rem;line-height:2;padding:1.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem}
+.card h2{margin-top:0;font-size:1.2rem}.card ul{padding-left:1.2rem;margin:.5rem 0}
+a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem}
+.post{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+.post time{color:var(--muted);font-size:.9rem}.post h2{margin:.3rem 0}
